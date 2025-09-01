@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DataBaseFirst": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
