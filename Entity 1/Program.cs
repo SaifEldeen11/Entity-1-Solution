@@ -1,4 +1,5 @@
-﻿using Entity_1.Contexts;
+﻿// This Code was made by Eng Saif :)
+using Entity_1.Contexts;
 using Entity_1.InheritanceModels;
 using Entity_1.Migrations;
 using Entity_1.Models;
@@ -13,6 +14,8 @@ namespace Entity_1
     {
         static void Main(string[] args)
         {
+            // So here all the demo the rest was database first and all was physical implemntation
+            // here is all the code i hope it is good thanks for ur time :)
             #region Joins
             // Matching records form two records
             //using CompanyDbContext context = new CompanyDbContext();
